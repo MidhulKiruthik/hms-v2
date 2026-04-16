@@ -1,0 +1,10 @@
+hms/
+node_modules/
+migrations/
+instance/
+frontend/node_modules
+.env
+celerybeat-schedule
+celerybeat-schedule-shm
+celerybeat-schedule-wal
+__pycache__

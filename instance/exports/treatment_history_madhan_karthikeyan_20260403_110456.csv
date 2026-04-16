@@ -1,0 +1,9 @@
+Date,Doctor,Specialization,Status,Reason,Diagnosis,Symptoms,Severity,Treatment Plan,Medications,Follow-up,Notes
+2026-03-05,Dr. Maestar,Cardiology,booked,,,,,,,,
+2026-03-05,Dr. Maestar,Cardiology,booked,,,,,,,,
+2026-03-04,Dr. Maestar,Cardiology,cancelled,,,,,,,,
+2026-03-04,Dr. Maestar,Cardiology,completed,,Anemia,Food poison,mild,"Take medicine, drink hot water","Gastric Juice (10ml, Twice, 3 days)",1_week,
+2026-03-03,Dr. Maestar,Cardiology,Cancelled,Heart pain,,,,,,,
+2026-03-02,Dr. Maestar,Cardiology,Completed,,Heart treatment,heart related,mild,6 months,"Aspirin (20mg, Twice, 6 days)",1_week,Come again soon
+2026-03-02,Dr. Maestar,Cardiology,Cancelled,,,,,,,,
+2026-03-02,Dr. Maestar,Cardiology,Booked,,,,,,,,
